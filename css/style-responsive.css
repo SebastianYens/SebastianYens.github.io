@@ -1156,3 +1156,305 @@ Primary use:    MultiPurpose Template
     }
 
 }
+
+/* Portfolio refresh, December 2026 */
+
+.intro-title{
+    font-size: 16px;
+}
+.band-title{
+    margin-top: 0;
+    font-size: 21px;
+}
+#home .hs-line-18{
+    display: table;
+    width: auto;
+    padding-left: 14px;
+    padding-right: 14px;
+}
+#contact .contact-row{
+    max-width: 1120px;
+}
+.about-btn{
+    margin-top: 10px;
+}
+.page-section .container > img{
+    max-width: 100%;
+}
+
+/* Tile captions stay visible, so they also work on touch screens */
+
+.works-grid.hide-titles.captions-visible .work-item .work-intro,
+.works-grid.hide-titles.captions-visible .work-item:hover .work-intro{
+    opacity: 1;
+    bottom: 0;
+    height: auto;
+    padding: 14px 16px;
+    background: rgba(0,0,0, .75);
+    -webkit-transform: none;
+    transform: none;
+}
+.works-grid.captions-visible .work-item .work-title,
+.works-grid.captions-visible .work-item:hover .work-title{
+    margin-bottom: 4px;
+    color: #fff;
+}
+.works-grid.captions-visible .work-item .work-descr,
+.works-grid.captions-visible .work-item:hover .work-descr{
+    color: #D2BF55;
+}
+.works-grid.captions-visible .work-item:hover .work-img:after{
+    background: rgba(20,20,20, .25);
+}
+
+/* Project results */
+
+.project-stats{
+    text-align: center;
+}
+.project-stats .stat-number{
+    font-size: 40px;
+    line-height: 1.3;
+}
+.project-stats .stat-label{
+    color: #fff;
+    font-size: 14px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+.project-stats .stat-goal,
+.stat-note{
+    color: rgba(255,255,255, .7);
+    font-size: 14px;
+}
+.stat-note{
+    margin: 35px 0 0;
+}
+
+/* Two photos side by side */
+
+.photo-pair img{
+    width: 100%;
+}
+.photo-pair .text{
+    margin: 15px 0 0;
+    text-align: center;
+}
+.photo-pair + .micro-section{
+    padding: 25px 0 0;
+}
+@media only screen and (max-width: 767px) {
+    .photo-pair > div + div{
+        margin-top: 30px;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+
+    /* Keep page titles clear of the logo */
+    .page-section.project-head,
+    .small-section.project-head{
+        padding: 105px 0 35px;
+    }
+
+    #home .home-text{
+        padding-top: 110px;
+        padding-bottom: 60px;
+    }
+
+    .project-stats > div{
+        margin-bottom: 28px;
+    }
+
+    .stat-note{
+        margin-top: 10px;
+    }
+
+}
+
+/* Tablets and small laptops: keep text off the screen edge and titles clear of the logo */
+@media only screen and (min-width: 769px) and (max-width: 1199px){
+    .small-section.project-head{
+        padding-top: 105px;
+    }
+    .home-section.small-section > .container{
+        padding-left: 35px;
+        padding-right: 35px;
+    }
+    .home-section.small-section > .container > .row{
+        margin-left: 0;
+        margin-right: 0;
+    }
+    .home-section.small-section .boom-padding{
+        margin-right: 0;
+        padding-right: 0;
+    }
+    .home-section.small-section .row > [class*="col-md-"]:first-child{
+        padding-left: 0;
+    }
+}
+@media only screen and (min-width: 1200px){
+    .small-section.project-head{
+        padding-top: 95px;
+    }
+}
+@media only screen and (min-width: 1200px) and (max-width: 1365px){
+    .home-section.small-section .boom-padding{
+        margin-right: 0;
+    }
+}
+
+/* Animated system cross-section */
+
+.flow-graphic{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.flow-graphic path{
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.flow-case path,
+.flow-line path,
+.flow-dash path{
+    fill: none;
+}
+.flow-case path{
+    stroke: #fff;
+    stroke-width: 18;
+}
+.flow-line path{
+    stroke-width: 12;
+}
+.flow-dash path{
+    stroke: #fff;
+    stroke-width: 5;
+    stroke-dasharray: 1 27;
+    animation: flow-move 1.1s linear infinite;
+}
+.flow-num circle{
+    fill: #1B2021;
+}
+.flow-num text{
+    fill: #D2BF55;
+    font-size: 56px;
+    font-weight: 600;
+    text-anchor: middle;
+}
+@keyframes flow-move{
+    from{ stroke-dashoffset: 28; }
+    to{ stroke-dashoffset: 0; }
+}
+@media (prefers-reduced-motion: reduce){
+    .flow-dash path{
+        animation: none;
+    }
+}
+.flow-legend{
+    margin: 25px 0 20px;
+    padding: 0;
+    list-style: none;
+    counter-reset: flow;
+    text-align: center;
+}
+.flow-legend li{
+    display: inline-block;
+    margin: 0 14px 8px;
+    font-size: 14px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    counter-increment: flow;
+}
+.flow-legend li:before{
+    content: counter(flow);
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin-right: 8px;
+    border-radius: 50%;
+    background: #1B2021;
+    color: #D2BF55;
+    font-size: 13px;
+    line-height: 24px;
+    letter-spacing: 0;
+    text-align: center;
+}
+
+/* Convertible table clip */
+
+.table-clip{
+    display: block;
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+}
+
+/* One left margin and even spacing for text (table page) */
+
+.tidy-text .page-section,
+.tidy-text .home-section{
+    padding: 60px 0;
+}
+.tidy-text .alt-features-descr,
+.tidy-text .alt-features-descr h2,
+.tidy-text .photo-pair .text{
+    text-align: left !important; /* overrides .align-center */
+}
+.tidy-text h2{
+    margin: 0 0 15px;
+    font-size: 21px;
+    font-weight: 400 !important; /* overrides .strong */
+    color: #111;
+}
+.tidy-text p{
+    max-width: 700px;
+    text-wrap: pretty;
+    margin-bottom: 0;
+}
+.tidy-text .micro-section{
+    padding: 12px 0 0;
+}
+.tidy-text .micro-section .text,
+.tidy-text .photo-pair .text{
+    margin: 12px 0 0;
+    font-size: 14px;
+    font-weight: 400 !important; /* overrides .strong */
+    line-height: 1.6;
+}
+.tidy-text .micro-section .text{
+    margin-top: 0;
+}
+@media only screen and (min-width: 992px) {
+    .tidy-text .home-section .row{
+        display: flex;
+        align-items: center;
+    }
+}
+.tidy-text .home-section.small-section > .container,
+.tidy-text .home-section.small-section .row > [class*="col-md-"]:first-child{
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.tidy-text .home-section.small-section > .container > .row{
+    margin-left: -15px;
+    margin-right: -15px;
+}
+/* Neighbouring sections on the same background share one gap */
+.tidy-text .page-section:not(.bg-light-boom) + .page-section:not(.bg-light-boom){
+    padding-top: 0;
+}
+.tidy-text .extra-small-section:not(.bg-light-boom){
+    padding-bottom: 35px;
+}
+@media only screen and (max-width: 991px) {
+    .tidy-text .clip-col{
+        margin-top: 30px;
+    }
+}
+@media only screen and (max-width: 767px) {
+    .tidy-text .page-section,
+    .tidy-text .home-section{
+        padding: 45px 0;
+    }
+}
